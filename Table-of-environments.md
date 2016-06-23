@@ -1,4 +1,4 @@
-Here is a synopsis of the environments as of 2016-06-20, as discussed in [Write more documentation about environments: Issue #106](https://github.com/openai/gym/issues/106).
+Here is a synopsis of the environments as of 2016-06-20, in order by space dimensionality.  See discusion and code in [Write more documentation about environments: Issue #106](https://github.com/openai/gym/issues/106).
 
 |Environment Id|Observation Space|Action Space|Reward Range|tStepL|Trials|rThresh
 |---|---|---|---|---|---|---|---|---|---|
