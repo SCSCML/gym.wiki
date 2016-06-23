@@ -1,5 +1,5 @@
 Welcome to the gym wiki!
 
-We haven't decided to use this wiki.  This is just an unsanctioned experiment for now, to see how well the wiki might work for us.
+Feel free to jump in and help document how the [gym](https://github.com/openai/gym/issues) works, summarize findings to date, preserve important information from the [gym gitter chat rooms](https://github.com/openai/gym/issues), surface great ideas from the [discussions of issues](https://github.com/openai/gym/issues), etc.
 
 * [Table of environments](https://github.com/openai/gym/wiki/Table-of-environments)
