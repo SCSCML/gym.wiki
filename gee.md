@@ -59,14 +59,17 @@ def discount_rewards(r):
         discounted_r[t] = running_add
     return discounted_r
 
-
+# up and down 액션의 확률을 구한다.
 def policy_forward(x):
     # h에 내적값 넣는다.
+    # h: 입력값과 히든 유닛의 중간값.
     h = np.dot(model['W1'], x)
     #RElu nonlinearity??
     # recitifier function. _/
     h[h < 0] = 0  # ReLU nonlinearity
+    # 출력레이어
     logp = np.dot(model['W2'], h)
+    #활성화함수 - sigmoid
     p = sigmoid(logp)
     return p, h  # return probability of taking action 2, and hidden state
 
